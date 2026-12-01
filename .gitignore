@@ -1,0 +1,27 @@
+# Large ROMs, GApps, Recovery Images, APKs, and Windows Executables
+# (GitHub has a 100 MB per-file limit; download links are documented in README.md and link.txt)
+*.zip
+*.img
+*.tar
+*.apk
+*.exe
+*.dll
+*.md5
+*.lz4
+*.bin
+
+# Extracted third-party tool directories
+tools/
+rom/
+recovery/
+microg/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
